@@ -1,0 +1,842 @@
+:root{
+    --color-principal:black;
+    --color-hover:RosyBrown;
+    --color-terciario:Crimson;
+    --tipografia-parrafos:'Outfit', sans-serif;
+    --tipografia-home:'Outfit', sans-serif;
+    --tipografia-trabajos:'Outfit', sans-serif;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+/*HASTA AQUI LLEGA EL RESET CSS*/
+
+/*HOME*/
+
+
+.Header-content h1 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 200;          
+    text-transform: uppercase; 
+    letter-spacing: 0.5rem;    
+    font-size: 1.2rem;         
+    color: rgba(255, 255, 255, 0.9); 
+    margin-bottom: 40px;     
+}
+
+/*--MENU DEL HOME--*/
+.Nav-header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;               
+    justify-content: center;
+}
+
+.Nav-header a {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    font-size: 0.7rem;         
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.6s ease;
+}
+/*--HOVER DEL HOME--*/
+.Nav-header a:hover {
+    color: white;
+    font-size: 1rem;             
+}
+
+
+.Header {
+    display: grid;
+    grid-template-areas: "pila";
+    place-items: center;
+    width: 100%;
+    height: 100vh;            
+    overflow: hidden;
+    
+}
+
+.Header-img {
+    grid-area: pila;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.Header-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9);  
+}
+
+.Header-content {
+   grid-area: pila;
+    z-index: 10;
+    text-align: center;
+    
+    
+    transform: translateY(-350px); 
+    
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*PASAMOS AL CONTACT O ABOUT ME DIRECTOS*/
+
+/*--HEADER Y NAV DEL CONTACT--*/
+
+.Header-about{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+
+margin: 1.25rem
+}
+.Nav-header-about ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-about {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+
+
+
+    
+    & a {
+        text-decoration: none;
+        color: black;
+        
+        font-weight: 600; 
+        
+        font-size: 1.1rem; 
+        
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+
+   
+}
+/*--HOVER DEL MENU DE ABOUT ME--*/
+.Menu-about .About-li a:hover {
+    opacity: 0.3;
+    font-size: 1.2rem;
+}
+
+/*--ACABAMOS CON EL NAV Y VAMOS CON EL CONTENIDO--*/
+
+.Section-about{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    
+    margin: 100px 200px;
+    gap: 100px;
+
+}
+
+
+
+.Container-text-about{
+    
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    gap: 100px;
+    
+    /*ANIMACION TEXTO*/
+    animation-name: entradaSuave;
+    animation-duration: 1.2s;
+    animation-fill-mode: forwards; 
+    animation-delay: 0.2s; 
+    opacity: 0;
+    
+
+    & h2{
+        font-family: var(--tipografia-trabajos);
+    }
+    & p{
+        font-family: var(--tipografia-parrafos);
+        font-size: 1rem;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify;
+        hyphens: auto;
+       
+  }
+  
+
+}
+
+
+
+/*EMPEZAMOS CON EL CSS DE LOS WORKS*/
+
+
+/*--NAV DEL WORKS--*/
+
+.Header-works{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+margin: 1.25rem
+}
+.Nav-header-works ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-works {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+
+
+
+    
+    & a {
+        text-decoration: none;
+        color: black;
+        
+        font-weight: 600; 
+        
+        font-size: 1.1rem; 
+        
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+
+   
+}
+
+/*--HOVER DEL MENU DE WORKS--*/
+
+.Menu-works .Works-li a:hover {
+font-size: 1.2rem;
+opacity: 0.3;
+}
+
+
+/*--WORKS LISTA DE PROYECTOS--*/
+
+.Works-list{
+ 
+    margin: 50px 50px;  
+    padding: 50px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    list-style: none;
+
+    & a {
+        text-decoration: none;
+        font-family: var(--tipografia-trabajos);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+
+        
+    }
+
+}
+
+.Works-list a:hover{
+    color: white;
+    font-size: 2.3rem;
+    
+}
+
+
+/*EMPEZAMOS CON EL CSS DEL PROYECTO 1*/
+
+/*--NAV DEL PRYECTO1--*/
+
+.Header-proyecto1{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+margin: 1.25rem
+}
+.Nav-header-proyecto1 ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-proyecto1 {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+}
+
+   
+    .Menu-proyecto1 a {
+        text-decoration: none;
+        color: black; 
+        font-weight: 600; 
+        font-size: 1.1rem; 
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+
+    /*--HOVER PROYECTO 1--*/
+     .Menu-proyecto1 .Li-proyecto1 a:hover{
+    opacity: 0.3;
+    font-size: 1.2rem;   
+ }
+
+
+
+/*--CONTENEDOR DE TEXTO E IMAGENES PROYECTO 1--*/
+
+.Section-proyecto1{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 20px 20px;
+    padding: 3.75rem 3.75rem;
+    
+    & h2{
+       
+        font-family: var(--tipografia-trabajos);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+
+    }
+
+    & p{
+         font-family: var(--tipografia-parrafos);
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+    }
+}
+
+
+.Contenedor-imagenes-proyecto1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 60px;
+}
+
+/*--ANIMACIÓN PARRAFO PROYECTO 1--*/
+
+.Paragraph1-section{
+    animation-name: aparicionProyectoUno;
+    animation-duration: 2s;
+    animation-delay: 1ms;
+    animation-iteration-count: 1; 
+    animation-fill-mode: forwards;
+}
+
+
+/*EMPEZAMOS CON EL CSS DEL PROYECTO 2*/
+
+/*--NAV DEL PRYECTO2--*/
+
+.Header-proyecto2{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+margin: 1.25rem
+}
+.Nav-header-proyecto2 ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-proyecto2 {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+}
+
+   
+    .Menu-proyecto2 a {
+        text-decoration: none;
+        color: black; 
+        font-weight: 600; 
+        font-size: 1.1rem; 
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+
+
+    /*--HOVER PROYECTO 2--*/
+     .Menu-proyecto2 .Li-proyecto2 a:hover{
+    opacity: 0.3;
+    font-size: 1.2rem;   
+ }
+
+    
+/*--GALERIA DE IMAGENES PROYECTO 2--*/
+
+
+.Section-proyecto2{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 20px 20px;
+    padding: 3.75rem 3.75rem;
+    
+    & h2{
+       
+        font-family: var(--tipografia-trabajos);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+
+    }
+
+    & p{
+         font-family: var(--tipografia-parrafos);
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+    }
+}
+
+
+.Contenedor-imagenes-proyecto2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 60px;
+}
+
+/*--ANIMACION PARRAFO PROYECTOS 2--*/
+.Paragraph2-section{
+    animation-name: aparicionProyectoDos;
+    animation-duration: 2s;
+    animation-delay: 1ms;
+    animation-iteration-count: 1; 
+    animation-fill-mode: forwards;
+}
+
+
+
+/*EMPEZAMOS CON EL CSS DEL PROYECTO 3*/
+
+/*--NAV DEL PRYECTO3--*/
+
+.Header-proyecto3{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+margin: 1.25rem
+}
+.Nav-header-proyecto3 ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-proyecto3 {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+}
+
+   
+    .Menu-proyecto3 a {
+        text-decoration: none;
+        color: black; 
+        font-weight: 600; 
+        font-size: 1.1rem; 
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+
+    /*--HOVER PROYECTO 3--*/
+     .Menu-proyecto3 .Li-proyecto3 a:hover{
+    opacity: 0.3;
+    font-size: 1.2rem;   
+ }
+
+
+    
+/*--GALERIA DE IMAGENES PROYECTO 3--*/
+
+
+.Section-proyecto3{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 20px 20px;
+    padding: 3.75rem 3.75rem;
+    
+    & h2{
+       
+        font-family: var(--tipografia-trabajos);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+
+    }
+
+    & p{
+         font-family: var(--tipografia-parrafos);
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+    }
+}
+
+
+.Contenedor-imagenes-proyecto3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 60px;
+}
+
+.Paragraph3-section{
+    animation-name: aparicionProyectoTres;
+    animation-duration: 2s;
+    animation-delay: 1ms;
+    animation-iteration-count: 1; 
+    animation-fill-mode: forwards;
+}
+
+
+/*EMPEZAMOS CON EL CSS DEL PROYECTO 4*/
+
+/*--NAV DEL PRYECTO4--*/
+
+.Header-proyecto4{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+margin: 1.25rem
+}
+.Nav-header-proyecto4 ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.Menu-proyecto4 {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 40px;
+}
+
+   
+    .Menu-proyecto4 a {
+        text-decoration: none;
+        color: black; 
+        font-weight: 600; 
+        font-size: 1.1rem; 
+        font-family: var(--tipografia-trabajos);
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+    }
+    /*--HOVER PROYECTO 4--*/
+     .Menu-proyecto4 .Li-proyecto4 a:hover{
+    opacity: 0.3;
+    font-size: 1.2rem;   
+ }
+
+
+    
+/*--GALERIA DE IMAGENES PROYECTO 4--*/
+
+
+.Section-proyecto4{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 20px 20px;
+    padding: 3.75rem 3.75rem;
+    
+    & h2{
+       
+        font-family: var(--tipografia-trabajos);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+
+    }
+
+    & p{
+         font-family: var(--tipografia-parrafos);
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1rem;
+        color: #333;
+
+    }
+}
+
+
+.Contenedor-imagenes-proyecto4{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 60px;
+}
+
+.Paragraph4-section{
+    animation-name: aparicionProyectoCuatro;
+    animation-duration: 2s;
+    animation-delay: 1ms;
+    animation-iteration-count: 1; 
+    animation-fill-mode: forwards;
+}
+
+
+
+/*KEY FRAMES*/
+
+/*KEY FRAMES DE LA SECCION ABOUT ME APARECE EL TEXTO CON EL H1*/
+
+@keyframes entradaSuave {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+      filter: blur(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+}
+
+/*KEYFRAMES DE LA SECCION PROYCETO 1, APARECE EL P MEDIANTE LA OPACIDAD*/
+
+@keyframes aparicionProyectoUno {
+    from {
+      opacity: 0;
+     
+    }
+    to {
+      opacity: 1;
+      
+    }
+}
+
+/*KEYFRAMES DE LA SECCION PROYCETO 2, APARECE EL P MEDIANTE LA OPACIDAD*/
+
+@keyframes aparicionProyectoDos {
+    from {
+      opacity: 0;
+     
+    }
+    to {
+      opacity: 1;
+      
+    }
+}
+
+/*KEYFRAMES DE LA SECCION PROYCETO 3, APARECE EL P MEDIANTE LA OPACIDAD*/
+
+@keyframes aparicionProyectoTres {
+    from {
+      opacity: 0;
+     
+    }
+    to {
+      opacity: 1;
+      
+    }
+}
+
+
+/*Y EMPEZAMOS CON LOS MEDIA QUERYS*/
+
+
+/* --- MEDIA QUERY DEFINITIVA 390px --- */
+
+@media (max-width: 390px) {
+
+    .Section-about, 
+    .Section-proyecto1, .Section-proyecto2, 
+    .Section-proyecto3, .Section-proyecto4 {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important; 
+        justify-content: center !important;
+        margin: 20px auto !important; 
+        padding: 10px !important;
+        width: 100% !important;
+    }
+
+    
+    .Container-text-about, .Paragraph1-section, .Paragraph2-section {
+        max-width: 90% !important;
+        text-align: center !important;
+        gap: 20px !important;
+    }
+
+    .Container-text-about p {
+        text-align: center !important; 
+    }
+
+    
+    .Contenedor-imagenes-proyecto1, 
+    .Contenedor-imagenes-proyecto2, 
+    .Contenedor-imagenes-proyecto3, 
+    .Contenedor-imagenes-proyecto4 {
+        grid-template-columns: 1fr !important; 
+        grid-gap: 20px !important;
+        width: 100% !important;
+        padding: 0 10px;
+    }
+
+    
+    .Header-about, .Header-works, .Header-proyecto1, .Header-proyecto2, .Header-proyecto3, .Header-proyecto4 {
+        flex-wrap: nowrap;
+        flex-direction: column;
+        justify-content: center ;
+        margin: 10px 0 ;
+    }
+
+    .Nav-header-about ul, .Menu-about, .Menu-works, .Menu-proyecto1 {
+        flex-direction: column ;
+        align-items: center ;
+        gap: 15px ;
+        margin: 20px 0 ;
+        padding: 0 ;
+    }
+
+    
+    .Nav-header ul {
+        gap: 15px;
+    }
+}
+@media (max-width: 390px) {
+   
+    .Container-text-about p, 
+    .Section-proyecto1 p, 
+    .Section-proyecto2 p, 
+    .Section-proyecto3 p, 
+    .Section-proyecto4 p,
+    .Paragraph1-section, .Paragraph2-section, 
+    .Paragraph3-section, .Paragraph4-section {
+        
+        
+        width: 100% !important;
+        max-width: 100% !important;
+
+       
+        margin-left: auto !important;
+        margin-right: auto !important;
+        
+       
+        text-align: center !important;
+
+        
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        
+        
+        display: block !important;
+    }
+}
+
+@media (max-width: 390px) {
+    .Works-list{
+        display: flex;
+        flex-direction: column;
+        margin: 60px 20px;
+        padding: 30px;
+        
+        
+       background-image: url('../Media/proyecto4-2.webp');
+       background-size: cover;
+       background-position: right;
+    }
+
+    .Works-list a{
+        color: white;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
